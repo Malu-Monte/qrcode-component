@@ -1,0 +1,44 @@
+body{
+    background:hsl(212, 45%, 89%) ;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+section{
+    background: hsl(0, 0%, 100%);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 200px;
+    width: 200px;
+    text-align: center;
+    height: 350px;
+    
+   
+
+}
+img{
+    width: 200px;
+    height: 210px;
+    border-radius: 10px;
+
+}
+.Titlestyle{
+    font-weight: 700;
+    color: hsl(218, 44%, 22%);
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.Paragraphstyle{
+    font-weight: 400;
+    color: hsl(216, 15%, 48%);
+    font-size: 15px;
+
+
+}
+
+
+
+
